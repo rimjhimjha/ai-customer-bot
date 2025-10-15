@@ -37,39 +37,7 @@ Simulates realistic customer support with **FAQ-based responses**, **contextual 
 | **Auth**       | Supabase Auth                          |
 | **Deployment** | Vercel, Render, Hugging Face Spaces    |
 
----
 
-## 🗂️ Project Structure
-
-```
-ai-customer-support-bot/
-│
-├── backend/
-│   ├── server.js                # Express entry point
-│   ├── routes/
-│   │   ├── chat.js              # /api/chat – Handles queries
-│   │   ├── faq.js               # /api/faq – FAQ management
-│   │   └── escalate.js          # /api/escalate – Escalation logging
-│   ├── services/
-│   │   ├── geminiClient.js      # Handles Gemini API calls
-│   │   └── supabaseClient.js    # Database operations
-│   └── utils/
-│       └── conversationMemory.js # Context handling
-│
-├── frontend/                    # (optional)
-│   ├── src/
-│   │   ├── components/ChatUI.tsx
-│   │   ├── pages/Home.tsx
-│   │   └── utils/api.ts
-│   └── package.json
-│
-├── .env.example
-├── README.md
-├── package.json
-└── LICENSE
-```
-
----
 
 ## 🧩 Database Schema (Supabase)
 
@@ -188,3 +156,4 @@ Basic examples of user prompts and AI bot responses:
 | I have an issue not listed here.      | Let me connect you to support.                                               |
 
 ---
+
